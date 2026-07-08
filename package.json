@@ -1,0 +1,20 @@
+{
+  "name": "shree-radhika-gems",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "concurrently -n web,api -c cyan,magenta \"npm run dev --workspace @shree-radhika-gems/web\" \"npm run dev --workspace @shree-radhika-gems/api\"",
+    "dev:web": "npm run dev --workspace @shree-radhika-gems/web",
+    "dev:api": "npm run dev --workspace @shree-radhika-gems/api",
+    "build": "npm run build --workspaces",
+    "lint": "npm run lint --workspaces",
+    "typecheck": "npm run typecheck --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "typescript": "^5.8.3"
+  }
+}

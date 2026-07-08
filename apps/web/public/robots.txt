@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://shreeradhikagems.com/sitemap.xml
